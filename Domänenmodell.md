@@ -1,2 +1,1 @@
-![Domänenmodell]
-(https://github.com/JackR1p/EPWS2019FringsKolesnikov/blob/master/Dom%C3%A4nenmodell_EP.png)
+![Domänenmodell](https://github.com/hendrikpawlowski/GDWWS1819SterleFringsPawlowski/blob/master/Material/(0)%20Dom%C3%A4nenmodell%201.1.png)
