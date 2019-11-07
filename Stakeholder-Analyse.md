@@ -8,7 +8,7 @@ Begriff **Abnehmer** umfasst: Studenten, Vegetarier/Veganer, Eltern mehrköpfige
 |Abnehmer<br>(Einzelperson)|Interesse/Anspruch|Verbrauchte Lebensmittel aus der Übersicht zu entfernen|Manuelle/Automatische Löschung dieser Lebensmittel|
 |Abnehmer<br>(Einzelperson)|Interesse|Auskunft über ablaufende Lebensmittel zu erhalten|Visuelle Repräsentation der Haltbarkeit|
 |Abnehmer<br>(Einzelperson)|Interesse|Verarbeitungsmethoden für Lebensmittel zu erhalten|Mengen und Zubereitungsinformationen für Gereichte|
-||Abnehmer<br>(Einzelperson)|Interesse|Möglichkeiten zur Weiterverwendung von Lebensmitteln zu erhalten|Bereitstellung von Informationen bezüglich Lebensmittelspenden|
+|Abnehmer<br>(Einzelperson)|Interesse|Möglichkeiten zur Weiterverwendung von Lebensmitteln zu erhalten|Bereitstellung von Informationen bezüglich Lebensmittelspenden|
 |Vegetarier/Veganer<br>(Einzelperson)|Interesse|Auf Sie zugeschnittene Verarbeitungsmethoden zu erhalten|Selektion von vegetarischen/vegane Gerichten|
 ||
  
