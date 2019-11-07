@@ -1,6 +1,6 @@
 **Einzelperson** oder **Organisation**, die ein **Anrecht**, einen **Anteil**, einen **Anspruch** oder ein **Interesse** auf ein bzw. an einem **System** oder an dessen **Merkmalen** haben, die ihren **Erfordernissen** und **Erwartungen** entsprechen.
 
-Begriff **Abnehmer** umfasst: Studenten, Vegetarier/Veganer, Eltern mehrköpfiger Familien, Rentner, Restaurants, Gaststätten, Mensen, Caterer und Hilfsorganisationen.
+Begriff **Abnehmer** umfasst: Studenten, Vegetarier/Veganer, Eltern mehr köpfiger Familien, Rentner, Restaurants, Gaststätten, Mensen, Caterer und Hilfsorganisationen.
 
 | Bezeichnung | Bezug zum System | Objektbereich |Erfordernis/Erwartung|
 |-------------|------------------|---------------|---------------------|
@@ -12,9 +12,12 @@ Begriff **Abnehmer** umfasst: Studenten, Vegetarier/Veganer, Eltern mehrköpfige
 |Abnehmer<br>(Einzelperson/Organisationen)|Interesse|bei Rezepten die Mengenangabe sich auf eine bestimmte Anzahl von Personen bezieht|individuelle Einstellung der Personenzahl mit folgender automatischer Berechnung der Mengen|
 |Abnehmer<br>(Einzelperson/Organisationen)|Interesse|bei Rezepten nur verträgliche Gerichte zu erhalten|Eingabe von Unverträglichkeiten mit folgender Selektion von Gerichten|
 |Abnehmer<br>(Einzelperson/Organisationen)|Interesse|Möglichkeiten zur Weiterverwendung von Lebensmitteln zu erhalten|Bereitstellung von Informationen bezüglich Lebensmittelspenden|
-|Vegetarier/Veganer<br>(Einzelperson)|Interesse|Auf Sie zugeschnittene Verarbeitungsmethoden zu erhalten|Selektion von vegetarischen/vegane Gerichten|
+|Abnehmer<br>(Einzelperson/Organisationen)|Interesse|Wissen über das Erkennen von abgelaufenen Lebensmitteln zu erhalten|diesbezüglich Informationen bereit zu stellen|
+|Vegetarier/Veganer<br>(Einzelperson)|Interesse|Auf Sie zugeschnittene Verarbeitungsmethoden zu erhalten|Selektion von vegetarischen/veganen Gerichten|
 |Rentner<br>(Einzelpersonen)|Interesse|Lebensmittel unkompliziert dem System zuzufügen|eine schnelle und bequeme Art der Eingabe|
 |Rentner<br>(Einzelpersonen)|Interesse|sich schnell und einfach im System zurechtzufinden|eine unkomplizierte Benutzung des Systems|
-|Restaurants<br>(Organisationen)|Interesse|Abnehmer ihrer nicht verkauften Lebensmittel zu finden|Entsprechende Auskunft über Hilfsorganisationen im Umkreis|
-|Restaurants, Gaststätten, Hilfsorganisationen, Mensen, Caterer<br>(Organisationen)|Interesse|Überblick über die Anzahl einer Ware zu erhalten|Bearbeitungsfunktion um die Anzahl zu erhöhen/verringern|
- 
+|Restaurants, Gaststätten, Hilfsorganisationen, Mensen, Caterer<br>(Organisationen)|Interesse|Abnehmer ihrer nicht verkauften Lebensmittel zu finden|Entsprechende Auskunft über Hilfsorganisationen im Umkreis|
+|Restaurants, Gaststätten, Hilfsorganisationen, Mensen, Caterer<br>(Organisationen)|Interesse|Auskunft über die Anzahl einer Ware zu erhalten|Bearbeitungsfunktion um die Anzahl zu nach Kauf erhöhen bzw. nach Verbrauch zu verringern|
+|Kühlschrank-Hersteller<br>(Organisationen)|Anrecht/Interesse/Anspruch|das System in Kühlschränke einzubauen|ein voll funktionstüchtiges und benutzbares System|
+|Ernährungsberater<br>(Einzelpersonen)|Interesse|an gesunden Rezepten|eine Selektion nach Kalorienanzahl der Gerichte|
+|Informatiker<br>(Einzelpersonen)|Interesse|Merkmale oder das ganze System für eigene Projekte zu verwenden|eine verständliche Verarbeitung des Systems| 
