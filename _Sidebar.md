@@ -4,3 +4,4 @@
 * [Domänenmodell](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/Dom%C3%A4nenmodell)
 * [Stakeholder Analyse](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/Stakeholder-Analyse)
 * [User Profiles](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/User-Profiles)
+* [Erfordernisse Anforderungen](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/Erfordernisse-Anforderungen)
