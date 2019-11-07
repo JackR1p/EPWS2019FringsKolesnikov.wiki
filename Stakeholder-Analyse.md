@@ -1,5 +1,11 @@
+Einzelperson oder Organisation, die ein Anrecht, einen Anteil, einen Anspruch oder ein Interesse auf ein bzw. an einem System oder an dessen Merkmalen haben, die ihren Erfordernissen und Erwartungen entsprechen.
+
+Begriff **Abnehmer** umfasst: Studenten, Vegetarier/Veganer, Eltern mehrköpfiger Familien, Rentner, Restaurants, Gaststätten, Mensen, Caterer, Hilfsorganisationen.
+
 | Bezeichnung | Bezug zum System | Objektbereich |Erfordernis/Erwartung|
 |-------------|------------------|---------------|---------------------|
-|Student<br>(Einzelperson)|Interesse|Übersicht seines Lebensmittel Inventars|Erwarten Eingabemöglichkeit des gewünschten Inhalts|
-|Student<br>(Einzelperson)|Interesse|Auskunft über ablaufende Lebensmittel zu erhalten|Erwarten visuelle Repräsentation der Haltbarkeit|
+|Abnehmer<br>(Einzelperson)|Interesse|Übersicht seines Lebensmittel Inventars|Eingabemöglichkeit des gewünschten Inhalts|
+|Abnehmer<br>(Einzelperson)|Interesse|Auskunft über ablaufende Lebensmittel zu erhalten|Visuelle Repräsentation der Haltbarkeit|
+|Abnehmer<br>(Einzelperson)|Interesse|Verarbeitungsmethoden für Lebensmittel zu erhalten|Mengen und Zubereitungsinformationen für Gereichte|
+|Vegetarier/Veganer<br>(Einzelperson)|Interesse|Auf Sie zugeschnittene Verarbeitungsmethoden zu erhalten|Selektion von Vegetarischen Gerichten|
  
