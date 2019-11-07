@@ -5,13 +5,13 @@ Begriff **Abnehmer** umfasst: Studenten, Vegetarier/Veganer, Eltern mehrköpfige
 | Bezeichnung | Bezug zum System | Objektbereich |Erfordernis/Erwartung|
 |-------------|------------------|---------------|---------------------|
 |Abnehmer<br>(Einzelperson/Organisationen)|Interesse|Übersicht seines Lebensmittel Inventars|Eingabemöglichkeit des gewünschten Inhalts|
-|Abnehmer<br>(Einzelperson)|Interesse/Anspruch|Verbrauchte Lebensmittel aus der Übersicht zu entfernen|Manuelle/Automatische Löschung dieser Lebensmittel|
-|Abnehmer<br>(Einzelperson)|Interesse|Auskunft über ablaufende Lebensmittel zu erhalten|Visuelle Repräsentation der Haltbarkeit|
-|Abnehmer<br>(Einzelperson)|Interesse|Auskunft über den maximalen Erhalt ihrer Lebensmittel zu bekommen|Informationen zur empfohlenen Lagerung und Verpackungsweise|
-|Abnehmer<br>(Einzelperson)|Interesse|Verarbeitungsmethoden für Lebensmittel zu erhalten|Mengen und Zubereitungsinformationen für Gerichte|
-|Abnehmer<br>(Einzelperson)|Interesse|bei Rezepten die Mengenangabe sich auf eine bestimmte Anzahl von Personen bezieht|individuelle Einstellung der Personenzahl mit folgender automatischer Berechnung der Mengen|
-|Abnehmer<br>(Einzelperson)|Interesse|bei Rezepten nur verträgliche Gerichte zu erhalten|Eingabe von Unverträglichkeiten mit folgender Selektion von Gerichten|
-|Abnehmer<br>(Einzelperson)|Interesse|Möglichkeiten zur Weiterverwendung von Lebensmitteln zu erhalten|Bereitstellung von Informationen bezüglich Lebensmittelspenden|
+|Abnehmer<br>(Einzelperson/Organisationen)|Interesse/Anspruch|Verbrauchte Lebensmittel aus der Übersicht zu entfernen|Manuelle/Automatische Löschung dieser Lebensmittel|
+|Abnehmer<br>(Einzelperson/Organisationen)|Interesse|Auskunft über ablaufende Lebensmittel zu erhalten|Visuelle Repräsentation der Haltbarkeit|
+|Abnehmer<br>(Einzelperson/Organisationen)|Interesse|Auskunft über den maximalen Erhalt ihrer Lebensmittel zu bekommen|Informationen zur empfohlenen Lagerung und Verpackungsweise|
+|Abnehmer<br>(Einzelperson/Organisationen)|Interesse|Verarbeitungsmethoden für Lebensmittel zu erhalten|Mengen und Zubereitungsinformationen für Gerichte|
+|Abnehmer<br>(Einzelperson/Organisationen)|Interesse|bei Rezepten die Mengenangabe sich auf eine bestimmte Anzahl von Personen bezieht|individuelle Einstellung der Personenzahl mit folgender automatischer Berechnung der Mengen|
+|Abnehmer<br>(Einzelperson/Organisationen)|Interesse|bei Rezepten nur verträgliche Gerichte zu erhalten|Eingabe von Unverträglichkeiten mit folgender Selektion von Gerichten|
+|Abnehmer<br>(Einzelperson/Organisationen)|Interesse|Möglichkeiten zur Weiterverwendung von Lebensmitteln zu erhalten|Bereitstellung von Informationen bezüglich Lebensmittelspenden|
 |Vegetarier/Veganer<br>(Einzelperson)|Interesse|Auf Sie zugeschnittene Verarbeitungsmethoden zu erhalten|Selektion von vegetarischen/vegane Gerichten|
 |Rentner<br>(Einzelpersonen)|Interesse|Lebensmittel unkompliziert dem System zuzufügen|eine schnelle und bequeme Art der Eingabe|
 |Rentner<br>(Einzelpersonen)|Interesse|sich schnell und einfach im System zurechtzufinden|eine unkomplizierte Benutzung des Systems|
