@@ -15,5 +15,6 @@ Begriff **Abnehmer** umfasst: Studenten, Vegetarier/Veganer, Eltern mehrköpfige
 |Vegetarier/Veganer<br>(Einzelperson)|Interesse|Auf Sie zugeschnittene Verarbeitungsmethoden zu erhalten|Selektion von vegetarischen/vegane Gerichten|
 |Rentner<br>(Einzelpersonen)|Interesse|Lebensmittel unkompliziert dem System zuzufügen|eine schnelle und bequeme Art der Eingabe|
 |Rentner<br>(Einzelpersonen)|Interesse|sich schnell und einfach im System zurechtzufinden|eine unkomplizierte Benutzung des Systems|
-||
+|Restaurants<br>(Organisationen)|Interesse|Abnehmer ihrer nicht verkauften Lebensmittel zu finden|Entsprechende Auskunft über Hilfsorganisationen im Umkreis|
+|Restaurants, Gaststätten, Hilfsorganisationen, Mensen, Caterer<br>(Organisationen)|Interesse|Überblick über die Anzahl einer Ware zu erhalten|Bearbeitungsfunktion um die Anzahl zu erhöhen/verringern|
  
