@@ -1,7 +1,7 @@
 **Einzelperson** oder **Organisation**, die ein **Anrecht**, einen **Anteil**, einen **Anspruch** oder ein **Interesse** auf ein bzw. an einem **System** oder an dessen **Merkmalen** haben, die ihren **Erfordernissen** und **Erwartungen** entsprechen.
 
-Begriff **Abnehmer** umfasst: 
-Student, Vegetarier/Veganer, Eltern mehr köpfiger Familien, Rentner (Einzelpersonen)
+Begriff **Abnehmer** umfasst:<br> 
+Student, Vegetarier/Veganer, Eltern mehr köpfiger Familien, Rentner (Einzelpersonen)<br>
 Restaurants, Gaststätten, Mensen, Caterer und Hilfsorganisationen (Organisationen)
 
 | Bezeichnung | Bezug zum System | Objektbereich |Erfordernis/Erwartung|
