@@ -22,3 +22,7 @@ Begriff **Abnehmer** umfasst: Student, Vegetarier/Veganer, Eltern mehr köpfiger
 * Falls Lebensmittel drohen in näherer Zukunft abzulaufen, muss das System fähig sein, dem Benutzer diesbezüglich eine Warnung mitzuteilen.
 * Falls Waren geöffnet, jedoch nicht verbraucht und wieder zurück gestellt werden, muss das System fähig sein, den Haltbarkeitszeitraum zu aktualisieren und überarbeitet anzuzeigen.
 * Das System muss dem Benutzer die Möglichkeit bieten, bei Verbrauch von Lebensmitteln die Einträge im System unkompliziert und schnell zu löschen.
+* Das System muss fähig sein, dem Benutzer Informationen zur richtigen Lagerung von Produkten bereitzustellen, damit für eine maximale Haltbarkeit bei Lebensmitteln gesorgt ist.
+* Das System muss fähig sein, dem Benutzer mitzuteilen, dass der Haltbarkeitszeitraum immer in Bezug auf die richtige Art der Lagerung berechnet wird.
+* Das System muss dem Benutzer die Möglichkeit bieten, Informationen zu einzelnen Produkten gezielt heraussuchen zu können.
+* Das System muss fähig sein, den Benutzer auf Merkmale von schlecht gewordenen Lebensmitteln hinzuweisen.
