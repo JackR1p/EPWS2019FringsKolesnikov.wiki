@@ -16,6 +16,7 @@ Begriff **Abnehmer** umfasst: Student, Vegetarier/Veganer, Eltern mehr köpfiger
 
 ## Anforderungen
 
+* Das System muss dem Benutzer die Möglichkeit bieten, neue Waren dem Lebensmittel manuell oder automatisch hinzuzufügen.
 * Das System muss fähig sein, dem Benutzer den Haltbarkeitszeitraum von Lebensmitteln anzuzeigen und diesen immer auf einen aktuellen Stand halten.
 * Das System muss dem Benutzer die Möglichkeit bieten, das Ablaufdatum von Lebensmitteln manuell/automatisch einzugeben und den Haltbarkeitszeitraum anhand des aktuellen Datums zu berechnen.
 * Das System muss fähig sein, den Benutzer über den Unterschied zwischen Mindesthaltbarkeit und tatsächlicher Haltbarkeit aufzuklären.
@@ -26,3 +27,8 @@ Begriff **Abnehmer** umfasst: Student, Vegetarier/Veganer, Eltern mehr köpfiger
 * Das System muss fähig sein, dem Benutzer mitzuteilen, dass der Haltbarkeitszeitraum immer in Bezug auf die richtige Art der Lagerung berechnet wird.
 * Das System muss dem Benutzer die Möglichkeit bieten, Informationen zu einzelnen Produkten gezielt heraussuchen zu können.
 * Das System muss fähig sein, den Benutzer auf Merkmale von schlecht gewordenen Lebensmitteln hinzuweisen.
+* Das System muss fähig sein, dem Benutzer den Inhalt seines Lebensmittel Inventars in einer Übersicht anzuzeigen.
+* Das System muss fähig sein, den angezeigten Inhalt nach der Länge der Haltbarkeit zu sortieren, damit Lebensmittel die drohen abzulaufen dem Benutzer immer als erstes ins Auge fallen.
+* Das System muss dem Benutzer die Möglichkeit bieten, den Sortier-Algorithmus des Inhalts individuell anzupassen.
+* Das System muss dem Benutzer die Möglichkeit bieten, eine Anzahl von bestimmten Lebensmitteln anzugeben.
+* Das System muss dem Benutzer die Möglichkeit bieten, die Anzahl von Lebensmitteln unkompliziert zu erhöhen bzw. zu verringern, damit die Inhaltsübersicht immer auf einem aktuellen Stand ist.
