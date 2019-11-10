@@ -13,3 +13,12 @@ Begriff **Abnehmer** umfasst: Student, Vegetarier/Veganer, Eltern mehr köpfiger
 * Als Abnehmer muss man die Inhaltsstoffe der zu verwendenden Produkte wissen, um bei Unverträglichkeiten nur verträgliche Produkte zu nutzen.
 * Als Abnehmer muss man die Anzahl eines vorhandenen Produktes wissen, um bei der Planung von Gerichten seinen vorhandenen Bestand immer im Auge behalten zu können.
 * Als Abnehmer muss man Möglichkeiten zur Schenkung von nicht brauchbaren Produkten verfügbar haben, um eine Lebensmittelverschwendung zu verhindern. 
+
+## Anforderungen
+
+* Das System muss fähig sein, dem Benutzer den Haltbarkeitszeitraum von Lebensmitteln anzuzeigen und diesen immer auf einen aktuellen Stand halten.
+* Das System muss dem Benutzer die Möglichkeit bieten, das Ablaufdatum von Lebensmitteln manuell/automatisch einzugeben und den Haltbarkeitszeitraum anhand des aktuellen Datums zu berechnen.
+* Das System muss fähig sein, den Benutzer über den Unterschied zwischen Mindesthaltbarkeit und tatsächlicher Haltbarkeit aufzuklären.
+* Falls Lebensmittel drohen in näherer Zukunft abzulaufen, muss das System fähig sein, dem Benutzer diesbezüglich eine Warnung mitzuteilen.
+* Falls Waren geöffnet, jedoch nicht verbraucht und wieder zurück gestellt werden, muss das System fähig sein, den Haltbarkeitszeitraum zu aktualisieren und überarbeitet anzuzeigen.
+* Das System muss dem Benutzer die Möglichkeit bieten, bei Verbrauch von Lebensmitteln die Einträge im System unkompliziert und schnell zu löschen.
