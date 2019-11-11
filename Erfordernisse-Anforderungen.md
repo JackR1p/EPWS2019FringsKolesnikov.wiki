@@ -34,4 +34,4 @@ Begriff **Abnehmer** umfasst: Student, Vegetarier/Veganer, Eltern mehr köpfiger
 * Das System muss dem Benutzer die Möglichkeit bieten, die Anzahl von Lebensmitteln unkompliziert zu erhöhen bzw. zu verringern, damit die Inhaltsübersicht immer auf einem aktuellen Stand ist.
 * Das System muss fähig sein, anhand einer Analyse des Inhalts passende Rezepte bzw. Verarbeitungsmethoden von Lebensmitteln bereitzustellen. 
 * Das System muss dem Benutzer die Möglichkeit bieten, nach Rezepten zur Verwendung bestimmter Lebensmittel zu suchen.
-* Das System muss fähig sein, dem Benutzer Zutaten und die Art der Zubereitung bereitzustellen, damit die Rezepte verstanden werden und korrekt nach gekocht werden könne.
+* Das System muss fähig sein, dem Benutzer die Anzahl der Zutaten und die Art der Zubereitung bereitzustellen, damit die Rezepte verstanden und korrekt nach gekocht werden könne.
