@@ -1,5 +1,5 @@
 * [Home](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki)
-* [Vergangenes Vorgehen](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/Vergangenes-Vorgehen)
+* [Vorgehen](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/Vorgehen)
 * [Problemszenario und Zielsetzung](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/Problemszenario-und-Zielsetzung)
 * [Domänenmodell](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/Dom%C3%A4nenmodell)
 * [Stakeholder Analyse](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/Stakeholder-Analyse)
