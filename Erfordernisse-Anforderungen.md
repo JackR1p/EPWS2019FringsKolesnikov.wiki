@@ -13,6 +13,9 @@ Begriff **Abnehmer** umfasst: Student, Vegetarier/Veganer, Eltern mehr köpfiger
 * Als Abnehmer muss man die Inhaltsstoffe der zu verwendenden Produkte wissen, um bei Unverträglichkeiten nur verträgliche Produkte zu nutzen.
 * Als Abnehmer muss man die Anzahl eines vorhandenen Produktes wissen, um bei der Planung von Gerichten seinen vorhandenen Bestand immer im Auge behalten zu können.
 * Als Abnehmer muss man Möglichkeiten zur Schenkung von nicht brauchbaren Produkten verfügbar haben, um eine Lebensmittelverschwendung zu verhindern. 
+* Als Abnehmer muss man ein System und seine Möglichkeiten verstanden haben um es optimal nutzen zu können.
+* Als Vegetarier/Veganer muss man Alternative Inhaltsstoffe zu Rezepten kennen, um Gerichte aufgrund der ausgesuchten Ernährungsweise zubereiten zu können.
+* Als Ernährungsberater muss man die Kalorien der Produkte kennen, um seinen Klienten für eine optimale Beratung zur Verfügung zu stehen.
 
 ## Anforderungen
 
