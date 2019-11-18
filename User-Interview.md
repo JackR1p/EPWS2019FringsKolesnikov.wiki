@@ -18,7 +18,7 @@ Im Rahmen der System Entwicklung wurden verschiedene Stakeholder zum Thema Leben
 
 |4. Worauf achten sie mehr bei Lebensmitteln, auf Merkmale (Farbe, Geruch etc.) oder auf das Mindesthaltbarkeitsdatum?|
 |-----------------------------------------------------------|
-|M80: Auf das Mindesthaltbarkeitsdatum achte ich eigentlich nie drauf, man kann die Sachen ja länger verwenden als es angezeigt wird.|
+|M80: Auf das Mindesthaltbarkeitsdatum achte ich eigentlich nie, man kann die Sachen ja länger verwenden als es angezeigt wird.|
 
 |5. Kommt es schon mal vor das sie Lebensmittel im Lebensmittel Inventar vergessen?|
 |-----------------------------------------------------------|
@@ -26,7 +26,7 @@ Im Rahmen der System Entwicklung wurden verschiedene Stakeholder zum Thema Leben
 
 |6. Gibt es denn Gründe dafür, dass sie diese Sachen vergessen?|
 |-----------------------------------------------------------|
-|M80: Manchmal zu viel eingekauft, da passiert es dann das mal hinten was in die Ecke reinrutscht und später wieder auffällt.|
+|M80: Manchmal zu viel eingekauft, da passiert es dann, dass mal hinten was in die Ecke reinrutscht und später wieder auffällt.|
 
 |7. Wenn ihnen auffällt das ein Produkt droht abzulaufen, wie gehen sie dann vor?|
 |-----------------------------------------------------------|
