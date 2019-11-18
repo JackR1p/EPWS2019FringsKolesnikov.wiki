@@ -3,6 +3,7 @@ Im Rahmen der System Entwicklung wurden verschiedene Stakeholder zum Thema Leben
 ## Befragte
 * Marlene, 80 Jahre alt, Rentner, versorgt sich und ihren Mann (gekennzeichnet durch M80).
 
+## Fragen 
 |1. Wie viele Personen leben mit ihnen zusammen im Haushalt.|
 |-----------------------------------------------------------|
 |M80: Wir leben hier zu zweit.|
@@ -82,3 +83,5 @@ Im Rahmen der System Entwicklung wurden verschiedene Stakeholder zum Thema Leben
 |19. Hätten Sie Interesse daran so ein System zu nutzen?|
 |-----------------------------------------------------------|
 |M80: Ausprobieren würde ich es mal. Wenn es mir dann gefällt nutze ich es bestimmt weiter.|
+
+## Zusammenfassung/Erkenntnisse
