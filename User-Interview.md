@@ -30,7 +30,7 @@ Im Rahmen der System Entwicklung wurden verschiedene Stakeholder zum Thema Leben
 
 |7. Wenn ihnen auffällt das ein Produkt droht abzulaufen, wie gehen sie dann vor?|
 |-----------------------------------------------------------|
-|M80: Meist sehe ich zu das es dann gegessen wir, sonst kann ich es auch einfrieren.|
+|M80: Meist sehe ich zu, dass es dann gegessen wir, sonst kann ich es auch einfrieren.|
 
 |8. Passiert es häufig, dass sie für bestimmte Gerichte während der Zubereitung zu wenig Zutaten besitzen?|
 |-----------------------------------------------------------|
