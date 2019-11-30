@@ -6,4 +6,6 @@
 |28.10.2019|-Besprechung des Domänenmodells<br>-Spezifizierung der Projektidee|-Ablaufplan erstellen<br>-Modelle der MCI anfertigen|
 |04.11.2019|-Besprechung der Erfordernisse und Anforderungen<br>-Vorbereitung des Foliensatzes|-Vorbereitung auf Audit 1|
 |11.11.2019|-Audit 1, Besprechung der Arbeitsergebnisse|-Arbeitsplanung der nächsten Wochen|
+|18.11.2019|Besprechung der Arbeitsplanung|Durchführung von Interviews zur Marktanalyse|
+|25.11.2019|Besprechung und Auswertung der Interviewergebnisse|Anschaffung des Rasberry Pi und Barcodescanners; Erlernung des Nötigen Wissens in Sachen rund um Internet of Things|
             
