@@ -65,36 +65,44 @@ Im Rahmen der System Entwicklung wurden verschiedene Stakeholder zum Thema Leben
 |M80: Teilweise, wir haben ein großes Lager, da kommt es schon mal vor das man nicht mehr alles im Kopf hat.|
 |E19: Größtenteils ja. Aber es gibt immer mal Sachen woran man nicht mehr denkt.|
 
-|13. Fällt es ihnen denn leicht Lebensmittel zu verbrauchen?|
+|13. Fällt es ihnen denn leicht Lebensmittel zu verbrauchen, wenn Sie es müssen?|
 |-----------------------------------------------------------|
 |M80: Ja, das ist kein Problem.|
+|E19: Dann wird versucht die Produkte ins nächste Kochen mit einzubauen, also ja.|
 
 |14. Haben Sie irgendwelche Unverträglichkeiten oder bestimmte Essgewohnheiten?|
 |-----------------------------------------------------------|
 |M80: Nein, hab ich nicht.|
+|E19: Ich esse kein Fleisch.|
 
 |14.1 Wenn ja, wie anstrengend ist es für Sie passende Rezepte/Gerichte zu finden?|
 |-----------------------------------------------------------|
 |M80: ---.|
+|E19: Macht keine Umstände.|
 
 |15. Kennen Sie neben dem eigenen Verbrauch auch noch andere Verwendungsmöglichkeiten für Lebensmittel und wenn ja welche?|
 |-----------------------------------------------------------|
 |M80: Man kann es verschenken, aber das tue ich nicht.|
+|E19: Nicht wirklich, man könnte es sonst noch an Tiere verfüttern.|
 
 |16. Würde ihnen eine Übersicht über ihr Lebensmittel Inventar helfen besser Lebensmittel zu verbrauchen oder damit weiter umzugehen?|
 |-----------------------------------------------------------|
 |M80: Ich denke schon, zumindest würde ich dann weniger vergessen.|
+|E19: Ja bestimmt.|
 
 |17. Wenn diese Übersicht in Form eines Systems existieren würde, welche Funktionen sollte es ihrer Meinung nach noch anbieten?|
 |-----------------------------------------------------------|
 |M80: Das mit der Übersicht würde mir schon reichen.|
+|E19: Mich daran erinnern wenn etwas schon lange im Kühlschrank steht.|
 
 |18. Produkte müssen dem benannten System auch hinzugefügt werden, welche Methoden würden ihnen dann am ehesten zusprechen (manuell eingeben, einscannen, per Sprachsteuerung etc.)?|
 |-----------------------------------------------------------|
 |M80: Einscannen wäre dann schon praktisch.|
+|E19: Ein Scanner wäre praktisch, am besten wenn man direkt den ganzen Kassenbon einscannen könnte.|
 
 |19. Hätten Sie Interesse daran so ein System zu nutzen?|
 |-----------------------------------------------------------|
 |M80: Ausprobieren würde ich es mal. Wenn es mir dann gefällt nutze ich es bestimmt weiter.|
+|E19: Ja, bei unserem großen Haushalt wäre das praktisch.|
 
 ## Zusammenfassung/Erkenntnisse
