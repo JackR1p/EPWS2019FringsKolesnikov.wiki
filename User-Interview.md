@@ -2,55 +2,68 @@ Im Rahmen der System Entwicklung wurden verschiedene Stakeholder zum Thema Leben
 
 ## Befragte
 * Marlene, 80 Jahre alt, Rentner, versorgt sich und ihren Mann (gekennzeichnet durch M80).
+* Ester, 19 Jahre alt, Studentin, wird von Familie mitversorgt (gekennzeichnet durch E19).
 
 ## Fragen 
 |1. Wie viele Personen leben mit ihnen zusammen im Haushalt.|
 |-----------------------------------------------------------|
 |M80: Wir leben hier zu zweit.|
+|E19: Insgesamt zu viert plus Hund.|
 
 |2. Wie oft kommt es vor das sie Lebensmittel in den Müll werfen?|
 |-----------------------------------------------------------|
 |M80: Selten, aber es kann mal passieren.|
+|E19: Selten.|
 
 |3. Wenn sie dann etwas wegwerfen, was ist dafür die häufigste Ursache?|
 |-----------------------------------------------------------|
 |M80: Manchmal findet man eben was, woran man nicht mehr gedacht hat.|
+|E19: Etwas ist schlecht geworden oder ich vergesse mal meine Brotdose zu leeren.|
 
 |4. Worauf achten sie mehr bei Lebensmitteln, auf Merkmale (Farbe, Geruch etc.) oder auf das Mindesthaltbarkeitsdatum?|
 |-----------------------------------------------------------|
 |M80: Auf das Mindesthaltbarkeitsdatum achte ich eigentlich nie, man kann die Sachen ja länger verwenden als es angezeigt wird.|
+|E19: Mehr auf die Merkmale.|
 
 |5. Kommt es schon mal vor das sie Lebensmittel im Lebensmittel Inventar vergessen?|
 |-----------------------------------------------------------|
 |M80: Ja ist auch schon passiert, habe ja auch mehr als nur einen Kühlschrank.|
+|E19: Neben der Sache mit der Brotdose vergessen, übersehen wir auch gerne mal Sachen im Kühlschrank.|
 
 |6. Gibt es denn Gründe dafür, dass sie diese Sachen vergessen?|
 |-----------------------------------------------------------|
 |M80: Manchmal zu viel eingekauft, da passiert es dann, dass mal hinten was in die Ecke reinrutscht und später wieder auffällt.|
+|E19: Meist sind die Sachen dann von anderen Produkten in Regalen oder im Kühlschrank verdeckt.|
 
 |7. Wenn ihnen auffällt das ein Produkt droht abzulaufen, wie gehen sie dann vor?|
 |-----------------------------------------------------------|
 |M80: Meist sehe ich zu, dass es dann gegessen wir, sonst kann ich es auch einfrieren.|
+|E19: Es in irgendeiner Form verarbeiten, aber ich halte mich bei solchen Sachen weniger an das MHD.|
 
 |8. Passiert es häufig, dass sie für bestimmte Gerichte während der Zubereitung zu wenig Zutaten besitzen?|
 |-----------------------------------------------------------|
 |M80: Nicht häufig aber es passiert gelegentlich auch mal.|
+|E19: Nein.|
 
 |9. Haben sie schon vermehrt etwas weggeworfen nur weil das MHD abgelaufen ist?|
 |-----------------------------------------------------------|
 |M80: Sehr selten. Das mache ich eigentlich nur bei rohem Fleisch.|
+|E19: Noch nie.|
 
-|10. Wie oft ziehen sie Hilfsmittel zur Informationsfindung zu Eigenschaften von Lebensmitteln (Lagerung, Verwendungetc.) hinzu?|
+|10. Wie oft ziehen sie Hilfsmittel zur Informationsfindung zu Eigenschaften von Lebensmitteln (Lagerung, Verwendung etc.) hinzu?|
 |-----------------------------------------------------------|
 |M80: Bei sowas verlasse ich mich immer auf meine Erfahrung.|
+|E19: Rezepte aus Kochbüchern oder ich starte eine schnelle Suche im Internet.|
 
-|11. Wie gut wissen Sie über die korrekte Lagerung von Lebensmitteln bescheid?|
+|11. Achten Sie vermehrt darauf die Produkte korrekt zu Lagern|
 |-----------------------------------------------------------|
 |M80: Ich sehe schon zu das ich Gemüse ins Gemüsefach lege und frische Sachen am besten in den Kühlschrank stecke.|
+|E19: Eigentlich schon, nur weiß ich nicht immer die korrekte Art der Lagerung.|
 
-|12. Ist ihnen schon häufiger aufgefallen, dass Sie aufgrund falscher bzw. keiner Informationen Lebensmittel falsch gelagert haben?|
+|12. Würden Sie denn behaupten, dass Sie eine gute Übersicht über ihr Lebensmittelinventar besitzen?|
 |-----------------------------------------------------------|
-|M80: Bis auf Obst manchmal denke ich nicht.|
+|M80: Teilweise, wir haben ein großes Lager, da kommt es schon mal vor das man nicht mehr alles im Kopf hat.|
+|E19: Größtenteils ja. Aber es gibt immer mal Sachen woran man nicht mehr denkt.|
 
 |13. Fällt es ihnen denn leicht Lebensmittel zu verbrauchen?|
 |-----------------------------------------------------------|
