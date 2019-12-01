@@ -53,7 +53,7 @@ Im Rahmen der System Entwicklung wurden verschiedene Stakeholder zum Thema Leben
 |M80: Manchmal zu viel eingekauft, da passiert es dann, dass mal hinten was in die Ecke reinrutscht und später wieder auffällt.|
 |E19: Meist sind die Sachen dann von anderen Produkten in Regalen oder im Kühlschrank verdeckt.|
 |L22: Ich vergesse ja nichts.|
-|Y24: Ich bin hin und wieder nicht Zuhause über eine gewisse Zeit und da vergesse ich dann hin und wieder mal was.|
+|Y24: Ich bin hin und wieder nicht Zuhause über eine gewisse Zeit und da vergesse ich dann mal was.|
 |A20: Wenn ich es kaufe aber eigentlich nicht brauche vergesse ich es mal schnell.|
 
 |7. Wenn ihnen auffällt das ein Produkt droht abzulaufen, wie gehen sie dann vor?|
