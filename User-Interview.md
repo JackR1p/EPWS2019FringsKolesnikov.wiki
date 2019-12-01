@@ -21,7 +21,7 @@ Im Rahmen der System Entwicklung wurden verschiedene Stakeholder zum Thema Leben
 |M80: Selten, aber es kann mal passieren.|
 |E19: Selten.|
 |L22: Ich versuche es zu vermeiden, jedoch passiert es hin und wieder mal.|
-|Y24: Das ich etwas nicht aufesse gibt es nicht, jedoch entsorge ich von Äpfeln und Boten den Rand.|
+|Y24: Das ich etwas nicht aufesse gibt es nicht, jedoch entsorge ich von Äpfeln und Broten den Rand.|
 |A20: Gelegentlich.|
 
 |3. Wenn sie dann etwas wegwerfen, was ist dafür die häufigste Ursache?|
