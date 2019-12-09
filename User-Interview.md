@@ -169,8 +169,12 @@ Im Rahmen der System Entwicklung wurden verschiedene Stakeholder zum Thema Leben
 |A20: Ich würde es auf jeden Fall mal ausprobieren ob es mir Arbeit erspart und wenn ja würde ich es sicherlich weiter nutzen.|
 
 ## Zusammenfassung/Erkenntnisse
+### Gründe für Verschwendung
 Nach Ausarbeitung der Antworten lässt sich das Problem der Lebensmittelverschwendung in zwei Hauptgründe aufteilen. Einerseits werden Produkte weggeworfen weil die Hausbesitzer den Überblick über ihr Lebensmittelinventar verlieren. Andererseits verfügen andere Stakeholder nicht über das Wissen, die Mittel oder gar die Motivation ihre Produkte zu entsprechenden Gerichten zu verarbeiten. 
 
 Dabei ist der Grund des Überblicksverlust überwiegend bei mehr köpfigen Familien und älteren Menschen zu beobachten. Sie kennen Mittel und haben die entsprechende Erfahrung um Lebensmittel zu verbrauchen, jedoch besitzen Sie dadurch, dass Sie für mehrere Personen sorgen müssen, viele Produkte die leicht mal vergessen oder übersehen werden.
 
 Das Problem der fehlenden Mittel tritt vermehrt bei Studenten und Menschen auf, die für sich selbst sorgen. Aus dem Grund der Selbstversorgung besitzen Sie auch wenig Lebensmittel, was eine leichte Übersicht ihrer Produkte zu Folge hat. Jedoch kommt es aufgrund von Unwissenheit und Faulheit dazu, dass Sie einen kleinen Kreis an Gerichten kennen und bei neuen Produkten Schwierigkeiten haben diese weiter zu nutzen. 
+
+### Systemeigenschaften
+Für die potentiellen Nutzer ist es wichtig, dass man Produkte unkompliziert dem System hinzufügen kann. Hier kam mehrmals der Wunsch auf einen Scan des gesamten Kassenzettels oder der Produkte auf. Sind die Produkte einmal hinzugefügt, so soll das System auch die Haltbarkeit anzeigen, sich gegebenenfalls bei Ablauf von Haltbarkeit melden und die Haltbarkeit in einer Überschaubaren Liste anzeigen (wobei die hierarchische Ordnung manuell Änderbar sein soll). Ebenso soll es eine Funktion zur Findung von Rezepten geben (anhand des Lebensmittel-Inhalts), um die Lebensmittel auch entsprechend verbrauchen zu können.
