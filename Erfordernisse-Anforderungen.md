@@ -27,6 +27,7 @@ Begriff **Abnehmer** umfasst: Student, Vegetarier/Veganer, Eltern mehr köpfiger
 * Das System muss fähig sein, den Benutzer über den Unterschied zwischen Mindesthaltbarkeit und tatsächlicher Haltbarkeit aufzuklären.
 * Falls Lebensmittel drohen in näherer Zukunft abzulaufen, muss das System fähig sein, dem Benutzer diesbezüglich eine Warnung mitzuteilen.
 * Falls Waren geöffnet, jedoch nicht verbraucht und wieder zurück gestellt werden, muss das System fähig sein, den Haltbarkeitszeitraum zu aktualisieren und überarbeitet anzuzeigen.
+* Das System muss dem Benutzer die Möglichkeit bieten, Einträge im System nach Verbrauch der Lebensmittel zu entfernen.
 * Das System muss fähig sein, dem Benutzer Informationen zur richtigen Lagerung von Produkten bereitzustellen, damit für eine maximale Haltbarkeit bei Lebensmitteln gesorgt ist.
 * Das System muss fähig sein, dem Benutzer mitzuteilen, dass der Haltbarkeitszeitraum immer in Bezug auf die richtige Art der Lagerung berechnet wird.
 * Das System muss dem Benutzer die Möglichkeit bieten, Informationen zu einzelnen Produkten gezielt heraussuchen zu können.
@@ -35,7 +36,7 @@ Begriff **Abnehmer** umfasst: Student, Vegetarier/Veganer, Eltern mehr köpfiger
 * Das System muss fähig sein, den angezeigten Inhalt nach der Länge der Haltbarkeit zu sortieren, damit Lebensmittel die drohen abzulaufen dem Benutzer immer als erstes ins Auge fallen.
 * Das System muss dem Benutzer die Möglichkeit bieten, den Sortier-Algorithmus des Inhalts individuell anzupassen.
 * Das System muss dem Benutzer die Möglichkeit bieten, eine Anzahl von bestimmten Lebensmitteln anzugeben.
-* Das System muss dem Benutzer die Möglichkeit bieten, die Anzahl von Lebensmitteln unkompliziert zu erhöhen bzw. zu verringern, damit die Inhaltsübersicht immer auf einem aktuellen Stand ist.
+* Das System muss dem Benutzer die Möglichkeit bieten, die Anzahl von Lebensmitteln zu erhöhen bzw. zu verringern, damit die Inhaltsübersicht immer auf einem aktuellen Stand ist.
 * Das System muss fähig sein, anhand einer Analyse des Inhalts passende Rezepte bzw. Verarbeitungsmethoden von Lebensmitteln bereitzustellen. 
 * Das System muss dem Benutzer die Möglichkeit bieten, nach Rezepten zur Verwendung bestimmter Lebensmittel zu suchen.
 * Das System muss fähig sein, dem Benutzer die Anzahl der Zutaten und die Art der Zubereitung bereitzustellen, damit die Rezepte verstanden und korrekt nach gekocht werden könne.
@@ -46,4 +47,4 @@ Begriff **Abnehmer** umfasst: Student, Vegetarier/Veganer, Eltern mehr köpfiger
 * Das System muss fähig sein, dem Benutzer Informationen zur Schenkung bzw. Spende von Lebensmitteln bereitzustellen.
 
 ### Nicht funktionale Anforderungen
-* Das System muss dem Benutzer die Möglichkeit bieten, bei Verbrauch von Lebensmitteln die Einträge im System unkompliziert und schnell zu löschen.
+* Das System muss dem Benutzer die Möglichkeit bieten, die Einträge im System unkompliziert zu entfernen.
