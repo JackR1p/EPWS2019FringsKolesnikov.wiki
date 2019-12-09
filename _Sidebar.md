@@ -5,3 +5,4 @@
 * [Stakeholder Analyse](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/Stakeholder-Analyse)
 * [User Interview](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/User-Interview)
 * [Erfordernisse Anforderungen](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/Erfordernisse-Anforderungen)
+* [HTA (Hierachical Task Analysis)](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/HTA-(Hierachical-Task-Analysis))
