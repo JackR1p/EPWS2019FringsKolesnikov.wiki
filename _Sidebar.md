@@ -6,5 +6,5 @@
 * [User Interview](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/User-Interview)
 * [Erfordernisse Anforderungen](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/Erfordernisse-Anforderungen)
 * [HTA (Hierachical Task Analysis)](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/HTA-(Hierachical-Task-Analysis))
-* [Use Cases (Essential, Concrete)](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/Use-Cases)
+* [Use Cases (Essential, Concrete)](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/Use-Case-(Essential,-Concrete))
 * [Abwägungen](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/Abw%C3%A4gungen)
