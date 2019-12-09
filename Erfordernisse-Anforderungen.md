@@ -18,6 +18,7 @@ Begriff **Abnehmer** umfasst: Student, Vegetarier/Veganer, Eltern mehr köpfiger
 * Als Ernährungsberater muss man die Kalorien der Produkte kennen, um seinen Klienten für eine optimale Beratung zur Verfügung zu stehen.
 
 ## Anforderungen
+### Funktionale Anforderungen
 
 * Das System muss dem Benutzer die Möglichkeit bieten, neue Waren dem Lebensmittel manuell oder automatisch hinzuzufügen.
 * Das System muss fähig sein, dem Benutzer den Haltbarkeitszeitraum von Lebensmitteln anzuzeigen und diesen immer auf einen aktuellen Stand halten.
@@ -44,3 +45,5 @@ Begriff **Abnehmer** umfasst: Student, Vegetarier/Veganer, Eltern mehr köpfiger
 * Das System muss fähig sein, den Benutzer über die Inhaltsstoffe in Produkten aufzuklären, damit bei Unverträglichkeiten keine schädlichen Produkte eingenommen werden.
 * Das System muss dem Benutzer die Möglichkeit geben, Rezepte mit unverträglichen Zutaten aus den Rezeptvorschlägen zu filtern.
 * Das System muss fähig sein, dem Benutzer Informationen zur Schenkung bzw. Spende von Lebensmitteln bereitzustellen.
+
+### Nicht funktionale Anforderungen
