@@ -19,17 +19,28 @@
 ### Zu Szenario 2
 |Negative Aspekte|Priorität|
 |----------------|---------|
-
+|Geringe Motivation aus Folge von höherem Aufwand neue Gerichte zu kochen| - |
+|Keine Erfahrung im Umgang mit neuen Gerichten| - |
+|Schwierigkeiten Produkte zu verbrauchen| -- |
+|Vergessen von Produkten| --- |
+|Verlust der Haltbarkeit durch Abwesenheit| -- |
 
 |Positive Aspekte|Priorität|
 |----------------|---------|
+|Gute Übersicht aufgrund geringer Anzahl an Produkten| + |
+|Überblick über Haltbarkeit der Produkte| ++ |
 
 |Designpotenziale|Priorität|
 |----------------|---------|
+|Bereitstellung von Rezepten für Gerichte| ++ |
+|Reduzierung des Aufwands der Rezeptfindung| ++ |
+|Erinnerung an Produkte und Haltbarkeit| + |
+|Überblick über Produkte und Haltbarkeit beibehalten| +++ |
 
 ### Zu Szenario 3
 |Negative Aspekte|Priorität|
 |----------------|---------|
+|||
 
 |Positive Aspekte|Priorität|
 |----------------|---------|
