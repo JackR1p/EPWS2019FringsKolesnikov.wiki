@@ -40,13 +40,20 @@
 ### Zu Szenario 3
 |Negative Aspekte|Priorität|
 |----------------|---------|
-|||
+|schlechtes Wissen über Anzahl an Produkten| -- |
+|Verschwendung der verwendeten Zutaten| --- |
 
 |Positive Aspekte|Priorität|
 |----------------|---------|
+|Zuziehen von Hilfsmitteln für Gerichte| ++ |
+|Wissen über Inhalt im Kühlschrank| ++ |
+|Motivation ein neues Gericht zu kochen| + |
 
 |Designpotenziale|Priorität|
 |----------------|---------|
+|Übersicht über Anzahl der Produkte| +++ |
+|Wissen über alternative Verwendungsmöglichkeit des Gerichtes nötig| + |
+|Anzeigen von Gerichten beibehalten| ++ |
 
 ### Zu Szenario 4
 |Negative Aspekte|Priorität|
