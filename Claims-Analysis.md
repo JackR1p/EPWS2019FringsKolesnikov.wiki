@@ -60,9 +60,20 @@ Diese Analysen basieren auf den 4 Szenarien zu finden unter: [Poblemszenarien](h
 ### Zu Szenario 4
 |Negative Aspekte|Priorität|
 |----------------|---------|
+|Sehr hoher Zeit-/ und Arbeitsaufwand| -- |
+|Schätzen des Haltbarkeitszeitraumes bei unverpackter Ware| - |
+
 
 |Positive Aspekte|Priorität|
 |----------------|---------|
+|Inhaltsübersicht des Kühlschrankes| +++ |
+|Notation der Haltbarkeit der Produkte| +++ |
+|Liste auf einem aktuellen Stand halten| ++ |
 
 |Designpotenziale|Priorität|
 |----------------|---------|
+|Verringerung des Arbeitsaufwands| +++ |
+|Abrufbare Informationen zu Haltbarkeit bei unverpackter Ware nötig| + |
+|Inhaltsübersicht beibehalten| ++ |
+|Notation der Haltbarkeit beibehalten| +++ |
+|Übersicht auf aktuellem Stand halten| +++ |
