@@ -48,6 +48,14 @@ Die App Bring! dient als digitale Einkaufsliste. In dieser werden Lebensmittel Q
 
 Es werden nun mit den Vorkenntnissen der Vorherigen Schritte Frames mit vielen verschiedenen Layouts gemacht. Diese müssen in diesem Schritt noch nicht detailiert sein sondern einen Überblick geben, wie auf einem Frame Information verschieden dargestellt werden kann. 
 
+![](https://www.draw.io/#G1h4N5v8IV2vf08NklBBJH3-Zxs3VNhZHS)
+
+### Mockup Abwägungen
+
+Begrüßungsbildschirm?
+Anzeige des Systemnamen/Titels
+Größe der Buttons
+
 # 5. Erstellung des Wireframes
 
 Aus den auf dem ersten Blick geeignetsten Frames soll nun ein echtes, detailiertes Wireframe erstellt werden und Personen zum testen gegeben werden. Anhand des Feedbacks sollen Probleme behoben und Frames angepasst werden. Die Angepassten Frames werden so oft wieder getestet und angepasst, bis Sie der nötigen Qualität entsprechen. 
