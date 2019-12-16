@@ -1,1 +1,2 @@
-Lol krasse Abwägungen
+### Zuständigkeitsbereich des Systems
+Am Anfang stand die Frage bei welchen Bereichen des Alltags unser System helfen soll. Die geplante Übersicht und Rezeptfindung soll sich nur auf schon vorhandene Lebensmittel im Inventar des Benutzers beziehen. Von einer Beeinflussung der Kaufentscheidung wurde abgesehen, da es für das System unwichtig ist was genau gekauft werden soll. Es bezieht sich vielmehr darauf wie mit den schon vorhandenen Lebensmitteln umgegangen wird.
