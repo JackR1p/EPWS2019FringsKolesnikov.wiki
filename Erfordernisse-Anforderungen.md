@@ -48,3 +48,8 @@ Begriff **Abnehmer** umfasst: Student, Vegetarier/Veganer, Eltern mehr köpfiger
 
 ### Nicht funktionale Anforderungen
 * Das System muss dem Benutzer die Möglichkeit bieten, die Einträge im System unkompliziert zu entfernen.
+* Das System muss dem Benutzer die Möglichkeit bieten neue Einträge schnell und unkompliziert dem System hinzuzufügen.
+* Das System muss fähig sein dem Benutzer die Haltbarkeitszeiträume zuverlässig und überschaubar anzuzeigen.
+* Das System muss fähig sein, den Unterschied zwischen Mindesthaltbarkeit und tatsächlicher Haltbarkeit kurz und verständlich zu erklären.
+* Das System muss fähig sein, den Benutzer über eine schnelle Verbindung in den Bearbeitungsmodus von Produkten wechseln zu lassen.
+* Die Dialogschritte des Systems müssen verständlich dem Benutzer präsentiert werden.
