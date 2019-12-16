@@ -8,3 +8,5 @@
 
 | User intention | system responsibility |
 |----------------|-----------------------|
+
+https://imgur.com/a/EpCgNtL
