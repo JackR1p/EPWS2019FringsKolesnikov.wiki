@@ -27,6 +27,36 @@ Einspeichern eines neuen Lebensmittels manuell
 Entfernen eines Verbrauchten Lebensmittels
 Alle im System gespeicherten Lebensmittel ansehen und nach Kriterien sortieren
 ### sonstige
+Änderungen von Einstellungen (Helligkeit, Sprache, usw.)
+Ansehen und Durchsuchen möglicher Rezepte
+Ansehen genauerer Details eines Lebensmittels
+(Falls nötig und Teil des Systems)Registrierung, Anmeldung und Abmeldung
+
+Da die Funktionen von oberster Priorität die Funktionen sind, die am häufigsten bei der Benutzung des Systems benutzt werden, sollten diese mit möglichst wenigen Klicks durchführbar sein. Zusätzlich sollte das Layout helfen diese Funktionen am einfachsten zu finden und diese so schnell wie möglich nacheinander durchzuführen oder von einer Funktion zu einer anderen hoher Priorität zu wechseln. Zusätzlich sollten Funktionen die für gewöhnlich nacheinander benutzt werden, simpel nacheinander benutzt werden können. So würde jemand, der zum Kühlschrank geht um zu sehen welche Lebensmittel gerade zur Verfügung stehen, häufig gleichzeitig genauere Informationen zu einem Lebensmittel nachschauen oder mögliche Rezepte für Speisen ansehen, welche mit jenem Lebensmittel erstellt werden können. Dies bedeutet, das man vom Überblick-frame auf die Frames mit diesen Informationen springen können soll.
+
+# 3. Inspiration anhand exisierender UI/UX
+
+Bei der Erstellung eines Wireframes ist es sinnvoll, sich von bereits vorhandener UI inspirieren zu lassen. Anhand dieser kann man sich selbst ein Verständnis davon machen, was gut ankommt und was für unser System unbrauchbar ist. Dies ist ein normaler Vorgang bei der Erstellung von UI, da man damit rechnet das Benutzer in ihrem Alltag sehr viele Programme, Systeme, Apps usw benutzen und benutzt haben. Bei der Benutzung eines neuen Systems ist man es gewohnt, die Anwendungslogik anzuwenden, welche man aus ähnlichen Programmen gelernt hat. Dies bedeutet nicht das man ein System einfach klauen kann, sondern das man nicht bei der Erstellung einer UI das Rad neu erfinden sollte wenn man es vermeiden kann. 
+
+## Beispiele
+
+### Bring!
+
+Die App Bring! dient als digitale Einkaufsliste. In dieser werden Lebensmittel Quadrate dargestellt, in denen der Name des Produktes steht und ein Logo welches jenes repräsentiert. Da diese noch dazu in Kategorien sortiert und in den Kategorien alphabetisch sortiert sind, sind diese sehr einfach zu finden. Hinzu kommt eine Suchleiste, mit welcher Lebensmittel noch einfacher zu finden sind. Beim Scrollen durch die Liste verschwindet die Suchleiste, womit man noch mehr Produkte gleichzeitig im Bild hat. 
+
+# 4. Erstellung Mockup Frames
+
+Es werden nun mit den Vorkenntnissen der Vorherigen Schritte Frames mit vielen verschiedenen Layouts gemacht. Diese müssen in diesem Schritt noch nicht detailiert sein sondern einen Überblick geben, wie auf einem Frame Information verschieden dargestellt werden kann. 
+
+# 5. Erstellung des Wireframes
+
+Aus den auf dem ersten Blick geeignetsten Frames soll nun ein echtes, detailiertes Wireframe erstellt werden und Personen zum testen gegeben werden. Anhand des Feedbacks sollen Probleme behoben und Frames angepasst werden. Die Angepassten Frames werden so oft wieder getestet und angepasst, bis Sie der nötigen Qualität entsprechen. 
+
+
+
+
+
+
 
 
       
