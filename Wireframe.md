@@ -48,7 +48,7 @@ Die App Bring! dient als digitale Einkaufsliste. In dieser werden Lebensmittel Q
 
 Es werden nun mit den Vorkenntnissen der Vorherigen Schritte Frames mit vielen verschiedenen Layouts gemacht. Diese müssen in diesem Schritt noch nicht detailiert sein sondern einen Überblick geben, wie auf einem Frame Information verschieden dargestellt werden kann. 
 
-https://imgur.com/wH6dh6J
+https://imgur.com/a/ArJw8p6
 
 ### Mockup Abwägungen
 
