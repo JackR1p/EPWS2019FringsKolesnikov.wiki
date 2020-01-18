@@ -20,7 +20,7 @@ Begriff **Abnehmer** umfasst: Student, Vegetarier/Veganer, Eltern mehr köpfiger
 ## Anforderungen
 ### Funktionale Anforderungen
 
-* Das System muss dem Benutzer die Möglichkeit bieten, neue Waren dem Lebensmittel manuell oder automatisch hinzuzufügen.
+* Das System muss dem Benutzer die Möglichkeit bieten, neue Waren dem Lebensmittelinventar manuell oder automatisch hinzuzufügen.
 * Das System muss fähig sein, dem Benutzer den Haltbarkeitszeitraum von Lebensmitteln anzuzeigen und diesen immer auf einen aktuellen Stand halten.
 * Das System muss dem Benutzer die Möglichkeit bieten, das Ablaufdatum von Lebensmitteln manuell/automatisch einzugeben und den Haltbarkeitszeitraum anhand des aktuellen Datums zu berechnen.
 *Das System muss fähig sein, dem Benutzer die durchschnittliche Haltbarkeit von Lebensmitteln mitzuteilen.
