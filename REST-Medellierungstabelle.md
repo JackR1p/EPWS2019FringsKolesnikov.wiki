@@ -12,5 +12,5 @@
 | /products/{id} | PUT | Der Benutzer kann bei einem bestimmten Produkt dessen Eigenschaften bearbeiten | 200 | OK | JSON |"name", "marke", "datum"|"id", "name", "marke", "haltbarkeit"|
 |||| 400 | Bad Request |||| 
 |||| 404 | Not Found ||||
-| /products{id} | DELETE | Löscht ein bestimmtes Produkt aus der Liste | 200 | OK | JSON |  |  |
+| /products{id} | DELETE | Löscht ein bestimmtes Produkt aus der Liste | 204 | OK | JSON |  |  |
 |||| 404 | Not Found ||||
