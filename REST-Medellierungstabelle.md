@@ -5,5 +5,6 @@
 | /products | GET | Präsentiert dem Nutzer die gesamte Produktliste | 200 | OK | JSON |  | "produktliste" |
 | /products/{id} | GET | Präsentiert dem Benutzer ein bestimmtes Produkt aus der Liste | 200 | OK | JSON |  | "id", "name", "marke", "haltbarkeit" |
 | /products/{rezepte} | GET | Präsentiert anhand des Produktlisteninhalts passende Rezepte aus einer lokalen Rezept-Datenbank| 200 | OK | JSON |  | "rezeptliste" |
-| /products/{id} | PUT | Der Benutzer kann bei einem bestimmten Produkt dessen Eigenschaften bearbeiten | 200 | OK | JSON |
+| /products/{id} | PUT | Der Benutzer kann bei einem bestimmten Produkt dessen Eigenschaften bearbeiten | 200 | OK | JSON | 
+test | test2 |
 | /products{id} | DELETE | Löscht ein bestimmtes Produkt aus der Liste | 200 | OK | JSON |  |  |
