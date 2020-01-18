@@ -7,5 +7,6 @@
 * [Claims Analysis](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/Claims-Analysis)
 * [Erfordernisse Anforderungen](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/Erfordernisse-Anforderungen)
 * [Use Cases (Essential, Concrete)](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/Use-Case-(Essential,-Concrete))
+* [REST Modellierungstabelle](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/REST-Medellierungstabelle)
 * [Abwägungen](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/Abw%C3%A4gungen)
 * [Wireframe](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/Wireframe)
