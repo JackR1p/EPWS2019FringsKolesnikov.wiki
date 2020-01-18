@@ -4,4 +4,5 @@
 | /products/{scanId} | POST | Erstellt ein neues Produkt anhand einer scanId | 201 | Created | JSON | "datum" | "id", "name", "marke", "haltbarkeit" |
 | /products | GET | Präsentiert dem Nutzer die gesamte Produktliste | 200 | OK | JSON |  | "produktliste" |
 | /products/{id} | GET | Präsentiert dem Benutzer ein bestimmtes Produkt aus der Liste | 200 | OK | JSON |  | "id", "name", "marke", "haltbarkeit" |
+| /products/{rezepte} | GET | Präsentiert anhand des Produktlisteninhalts passende Rezepte aus einer lokalen Rezept-Datenbank| 200 | OK | JSON |  | "rezeptliste" |
 
