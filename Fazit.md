@@ -1,0 +1,2 @@
+# Zielsetzung
+Zu Beginn unseres Projektes hatten wir die Zielsetzung, durch ein interaktives System, die Problemstellung der Lebensmittelverschwenudng in teilen zu lösen. Hierzu schwebte uns ein System vor, dass den Inhalt des Lebensmittel-Inventars eines Benutzers auf einem Smart-Fridge anzeigt sowie passende Rezepte anhand des Inhaltes präsentiert. 
