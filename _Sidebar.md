@@ -12,3 +12,4 @@
 * [Anwendungslogik](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/Anwendungslogik)
 * [Abwägungen](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/Abw%C3%A4gungen)
 * [Wireframe](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/Wireframe)
+* [Fazit](https://github.com/JackR1p/EPWS2019FringsKolesnikov/wiki/Fazit)
